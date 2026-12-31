@@ -1,0 +1,10 @@
+{
+  "name": "ENGLISH UNIVERSE",
+  "description": "Listen. Understand. Repeat. Interactive English learning platform with an 8-stage shadowing studio, visual vocabulary with spaced repetition, illustrated stories, structured roleplay, CEFR placement assessment, and curriculum admin console.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
